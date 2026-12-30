@@ -555,10 +555,6 @@ Live application:
 
 https://alphabrain.lovable.app
 
-Lovable editor:
-
-https://lovable.dev/projects/9c0cc3b0-5955-48eb-a0a4-236da4ae23af
-
 For production deployment:
 
 1. Configure the required server-side market-data credentials.
