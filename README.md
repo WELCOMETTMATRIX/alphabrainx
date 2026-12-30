@@ -1,24 +1,19 @@
-
 # 🧠 Alpha Brain — AI-Powered Stock & Crypto Intelligence
 
-<p align="center">
-  **The Intelligence Layer for Financial Markets.**
-  
-  Analyze. Compare. Detect. Understand. Track.
-</p>
+\<p align="center">   \<strong>The Intelligence Layer for Financial Markets.\</strong>\<br/>   Analyze. Compare. Detect. Understand. Track. \</p>
 
-<p align="center">
-  <a href="https://alphabrain.lovable.app">Live Application</a> ·
-</p>
+\<p align="center">   \<a href="[https://alphabrain.lovable.app](https://alphabrain.lovable.app)">🌐 Live Application\</a> \</p>
 
-<p align="center">
-  ![AI](https://img.shields.io/badge/AI-Market_Intelligence-blueviolet)
-  ![Markets](https://img.shields.io/badge/Markets-Stocks%20%26%20Crypto-blue)
-  ![Data](https://img.shields.io/badge/Data-Live%20%26%20Validated-success)
-  ![License](https://img.shields.io/badge/License-MIT-green)
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/AI-Market_Intelligence-blueviolet](https://img.shields.io/badge/AI-Market_Intelligence-blueviolet)" alt="AI Market Intelligence"/>
+&#x20; \<img src="[https://img.shields.io/badge/Markets-Stocks%20%26%20Crypto-blue](https://img.shields.io/badge/Markets-Stocks%20%26%20Crypto-blue)" alt="Stocks and Crypto"/>
+&#x20; \<img src="[https://img.shields.io/badge/Data-Live%20%26%20Validated-success](https://img.shields.io/badge/Data-Live%20%26%20Validated-success)" alt="Market Data"/>
+&#x20; \<img src="[https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)" alt="MIT License"/>
+\</p>
 
 ---
+
+
 
 ## 🚀 Overview
 
